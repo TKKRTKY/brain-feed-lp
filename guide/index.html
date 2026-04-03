@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使い方ガイド — Brain Feed Context</title>
+  <meta name="description" content="Brain Feed Context の使い方ガイド。Quick Pause・Voice Pause・Resume の使い方を説明します。">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="nav-brand" href="../">Brain Feed Context</a>
+    <ul class="nav-links">
+      <li><a href="../guide/" style="color: var(--fg);">使い方</a></li>
+      <li><a href="../download/">ダウンロード</a></li>
+      <li><a href="https://github.com/TKKRTKY/brain-feed-context" target="_blank" rel="noreferrer">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <div class="container" style="padding-top: 48px; padding-bottom: 80px;">
+
+    <h1 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 8px;">使い方ガイド</h1>
+    <p style="color: var(--muted); margin-bottom: 48px;">Brain Feed Context をはじめて使う方へ</p>
+
+    <!-- これは何か -->
+    <div class="guide-section">
+      <h2>これは何か</h2>
+      <p>
+        Brain Feed Context は、タスク管理アプリではありません。<br>
+        <strong>中断前の思考の続きを残して、あとで再開しやすくするアプリ</strong>です。
+      </p>
+      <p>
+        タスク切替がしんどいのは、中断されること自体だけでなく、中断前に頭の中で整理していたことを、あとでもう一度立ち上げ直さなければならないからかもしれません。<br>
+        Brain Feed Context は、その立ち上げ直しの負荷を減らすために、思考の途中状態を素早く残せるようにしたアプリです。
+      </p>
+      <p>まずはこれだけ覚えれば十分です。</p>
+      <ul>
+        <li><strong>Quick Pause</strong> — 手で素早く残す</li>
+        <li><strong>Voice Pause</strong> — 音声で素早く残す</li>
+        <li><strong>Resume</strong> — その続きから戻る</li>
+      </ul>
+    </div>
+
+    <!-- Quick Pause -->
+    <div class="guide-section">
+      <h2>Quick Pause — 手で残す</h2>
+      <div class="screenshot-single">
+        <img src="../screenshots/manual-quick-pause.png" alt="Quick Pause">
+      </div>
+      <p>書くのは基本的に 2 つです。</p>
+      <ul>
+        <li><strong>Current state</strong>: 今なにをしていたか</li>
+        <li><strong>Next action</strong>: 次になにをするか</li>
+      </ul>
+      <p>例:</p>
+      <div class="callout">
+        <p>Current state: 権限境界の責務を見ていた<br>
+        Next action: A案とB案の差分を確認する</p>
+      </div>
+      <p>完璧に書かなくて大丈夫です。再開できるだけ残せれば十分です。</p>
+    </div>
+
+    <!-- Voice Pause -->
+    <div class="guide-section">
+      <h2>Voice Pause — 話して残す</h2>
+      <div class="screenshot-single">
+        <img src="../screenshots/manual-voice-pause-recording.png" alt="Voice Pause 録音中">
+      </div>
+      <p>打つより話す方が速い時に使います。</p>
+      <p>話す内容はこのくらいで十分です。</p>
+      <ul>
+        <li>今なにをしていたか</li>
+        <li>次になにをするか</li>
+        <li>必要なら詰まりポイント</li>
+      </ul>
+      <p>議事録のようにきれいに話す必要はありません。</p>
+      <p>録音後、構造化された内容を確認してから保存できます。</p>
+    </div>
+
+    <!-- Home / Resume -->
+    <div class="guide-section">
+      <h2>戻る時に見る — Home と Resume View</h2>
+      <div class="screenshots">
+        <img src="../screenshots/manual-home.png" alt="Home">
+        <img src="../screenshots/manual-resume-view.png" alt="Resume View">
+      </div>
+      <h3>Home</h3>
+      <p>Home は、一覧を見る場所というより、<strong>いま戻る文脈を選ぶ場所</strong>です。</p>
+      <h3>Resume View</h3>
+      <p>Resume View では、主に次を見ます。</p>
+      <ol>
+        <li>Brief</li>
+        <li>Next action</li>
+        <li>Blocker</li>
+      </ol>
+      <p>全部理解しようとしなくて大丈夫です。<strong>次の一歩が分かれば十分</strong>です。</p>
+    </div>
+
+    <!-- Context Detail -->
+    <div class="guide-section">
+      <h2>Context Detail — 必要なら整理する</h2>
+      <div class="screenshot-single">
+        <img src="../screenshots/manual-context-detail.png" alt="Context Detail">
+      </div>
+      <p>履歴を見たい時、タイトルを付けたい時、あとで直したい時に使います。毎回開く必要はありません。</p>
+    </div>
+
+    <!-- Active Context -->
+    <div class="guide-section">
+      <h2>Active Context</h2>
+      <div class="screenshot-single">
+        <img src="../screenshots/manual-active-context.png" alt="Active Context 表示">
+      </div>
+      <p>
+        いま触っている文脈を Active Context として持てます。これがあると、Pause 時に毎回文脈を選ばなくて済みます。
+      </p>
+      <p>必要な時だけ使えば大丈夫です。</p>
+      <p>
+        また、Pause がまだ無い空のコンテキストを先に作っておくこともできます。これからしばらく同じテーマを触る時に便利です。
+      </p>
+      <div class="screenshot-single">
+        <img src="../screenshots/manual-new-context.png" alt="空コンテキスト作成">
+      </div>
+    </div>
+
+    <!-- コツ -->
+    <div class="guide-section">
+      <h2>使う時のコツ</h2>
+      <ul>
+        <li>きれいに書こうとしない</li>
+        <li>Next action をできるだけ書く</li>
+        <li>Home では考え込みすぎない</li>
+        <li>迷ったら Voice Pause を使う</li>
+        <li>整理はあとでやる</li>
+      </ul>
+    </div>
+
+    <!-- 最初のおすすめ -->
+    <div class="guide-section">
+      <h2>最初のおすすめ</h2>
+      <p>最初は、次の 3 回だけ試してみてください。</p>
+      <ol>
+        <li>一度 Quick Pause</li>
+        <li>一度 Voice Pause</li>
+        <li>一度 Resume View から再開</li>
+      </ol>
+      <p>これで、このアプリが自分に合うかかなり分かります。</p>
+    </div>
+
+    <!-- Ollama -->
+    <div class="guide-section">
+      <h2>Ollama でローカル LLM を使う</h2>
+      <p>
+        Brain Feed Context は、ローカル LLM とも連携できます。
+        <a href="https://ollama.com" target="_blank" rel="noreferrer">Ollama</a> を使うと、クラウドに送らずに AI Brief の生成や音声の構造化を行えます。
+      </p>
+      <p>設定は <strong>Settings &gt; LLM</strong> から行います。</p>
+      <ul>
+        <li><strong>Provider</strong>: Ollama</li>
+        <li><strong>Base URL</strong>: <code>http://localhost:11434</code>（デフォルト）</li>
+        <li><strong>Model</strong>: 使用するモデル名（例: <code>llama3.2</code>）</li>
+      </ul>
+      <p>詳細なセットアップは <a href="https://ollama.com/docs" target="_blank" rel="noreferrer">Ollama 公式ドキュメント</a> を参照してください。</p>
+    </div>
+
+    <div style="margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); text-align: center;">
+      <a class="btn btn-primary" href="../download/">ダウンロードする</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <span>Brain Feed Context</span>
+    <span>
+      <a href="https://github.com/TKKRTKY/brain-feed-context" target="_blank" rel="noreferrer">GitHub</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
